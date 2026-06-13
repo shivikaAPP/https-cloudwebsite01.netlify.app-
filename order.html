@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - Cloud Shopping</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>☁️ Cloud Shopping</h2>
+    </div>
+
+    <div class="header-icons">
+        <i class="fas fa-user"></i>
+        <i class="fas fa-heart"></i>
+        <i class="fas fa-shopping-cart"></i>
+    </div>
+</header>
+
+<div class="order-container">
+
+    <h1>Place Your Order</h1>
+
+    <div class="product-preview">
+        <img src="laptop2.jpeg" alt="Laptop">
+        <h2>Selected Product</h2>
+        <p>Price: ₹45,999</p>
+    </div>
+
+    <form>
+
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Mobile Number" required>
+
+        <textarea placeholder="Delivery Address" rows="4" required></textarea>
+
+        <select required>
+            <option>Select Payment Method</option>
+            <option>Cash On Delivery</option>
+            <option>UPI</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>Net Banking</option>
+        </select>
+
+        <input type="number" placeholder="Quantity" min="1" required>
+
+        <button type="submit">
+            <i class="fas fa-check-circle"></i>
+            Confirm Order
+        </button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 Cloud Shopping - Secure Checkout</p>
+</footer>
+<div class="payment-icons">
+    <p>Accepted Payments:</p>
+    💳 Visa | Mastercard | UPI | Paytm | Google Pay
+</div>
+
+</body>
+</html>

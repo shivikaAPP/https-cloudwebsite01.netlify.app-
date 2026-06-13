@@ -1,0 +1,165 @@
+header{
+    background:#232f3e;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.search-box{
+    display:flex;
+}
+
+.search-box input{
+    width:300px;
+    padding:10px;
+    border:none;
+}
+
+.search-box button{
+    padding:10px 15px;
+    border:none;
+    background:orange;
+    color:white;
+}
+
+.header-icons i{
+    font-size:22px;
+    margin-left:15px;
+    cursor:pointer;
+}
+
+.navbar{
+    background:#37475a;
+    padding:12px;
+    text-align:center;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+.banner{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.category{
+    background:white;
+    text-align:center;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.category img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+footer{
+    background:#232f3e;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.order-container{
+    width:500px;
+    max-width:90%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.order-container h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.product-preview{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.product-preview img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.order-container input,
+.order-container textarea,
+.order-container select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.order-container button{
+    width:100%;
+    padding:12px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.order-container button:hover{
+    background:#218838;
+}
+
+.payment-icons{
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+}
